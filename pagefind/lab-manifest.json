@@ -52,8 +52,32 @@
       "kind": "page"
     },
     {
+      "url": "/en/people/chung-yu-hsu/",
+      "logicalUrl": "/en/people/chung-yu-hsu/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
       "url": "/en/people/daichi-fujiki/",
       "logicalUrl": "/en/people/daichi-fujiki/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/genta-inoue/",
+      "logicalUrl": "/en/people/genta-inoue/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/hikari-otsuka/",
+      "logicalUrl": "/en/people/hikari-otsuka/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/hiroaki-ito/",
+      "logicalUrl": "/en/people/hiroaki-ito/",
       "lang": "en",
       "kind": "person"
     },
@@ -70,8 +94,50 @@
       "kind": "person"
     },
     {
+      "url": "/en/people/kazuaki-iwaki/",
+      "logicalUrl": "/en/people/kazuaki-iwaki/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/kosuke-matsushima/",
+      "logicalUrl": "/en/people/kosuke-matsushima/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/kyo-kuroki/",
+      "logicalUrl": "/en/people/kyo-kuroki/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/mao-iwata/",
+      "logicalUrl": "/en/people/mao-iwata/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
       "url": "/en/people/masato-motomura/",
       "logicalUrl": "/en/people/masato-motomura/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/qiuhan-li/",
+      "logicalUrl": "/en/people/qiuhan-li/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/ryuji-oi/",
+      "logicalUrl": "/en/people/ryuji-oi/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/shenghang-huang/",
+      "logicalUrl": "/en/people/shenghang-huang/",
       "lang": "en",
       "kind": "person"
     },
@@ -82,8 +148,56 @@
       "kind": "person"
     },
     {
+      "url": "/en/people/takuma-ishibashi/",
+      "logicalUrl": "/en/people/takuma-ishibashi/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/takuto-nakamori/",
+      "logicalUrl": "/en/people/takuto-nakamori/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
       "url": "/en/people/tatsuya-kaneko/",
       "logicalUrl": "/en/people/tatsuya-kaneko/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/teruaki-tada/",
+      "logicalUrl": "/en/people/teruaki-tada/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/yuki-ichikawa/",
+      "logicalUrl": "/en/people/yuki-ichikawa/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/yuki-iwahashi/",
+      "logicalUrl": "/en/people/yuki-iwahashi/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/yuki-yamakawa/",
+      "logicalUrl": "/en/people/yuki-yamakawa/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/yuta-nagahara/",
+      "logicalUrl": "/en/people/yuta-nagahara/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/yuto-karashima/",
+      "logicalUrl": "/en/people/yuto-karashima/",
       "lang": "en",
       "kind": "person"
     },
@@ -96,6 +210,12 @@
     {
       "url": "/en/research/",
       "logicalUrl": "/en/research/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/research/past_projects/",
+      "logicalUrl": "/en/research/past_projects/",
       "lang": "en",
       "kind": "page"
     },
@@ -160,8 +280,32 @@
       "kind": "page"
     },
     {
+      "url": "/people/chung-yu-hsu/",
+      "logicalUrl": "/people/chung-yu-hsu/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
       "url": "/people/daichi-fujiki/",
       "logicalUrl": "/people/daichi-fujiki/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/genta-inoue/",
+      "logicalUrl": "/people/genta-inoue/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/hikari-otsuka/",
+      "logicalUrl": "/people/hikari-otsuka/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/hiroaki-ito/",
+      "logicalUrl": "/people/hiroaki-ito/",
       "lang": "ja",
       "kind": "person"
     },
@@ -178,14 +322,50 @@
       "kind": "person"
     },
     {
+      "url": "/people/kazuaki-iwaki/",
+      "logicalUrl": "/people/kazuaki-iwaki/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/kosuke-matsushima/",
+      "logicalUrl": "/people/kosuke-matsushima/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/kyo-kuroki/",
+      "logicalUrl": "/people/kyo-kuroki/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/mao-iwata/",
+      "logicalUrl": "/people/mao-iwata/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
       "url": "/people/masato-motomura/",
       "logicalUrl": "/people/masato-motomura/",
       "lang": "ja",
       "kind": "person"
     },
     {
-      "url": "/people/sample-student/",
-      "logicalUrl": "/people/sample-student/",
+      "url": "/people/qiuhan-li/",
+      "logicalUrl": "/people/qiuhan-li/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/ryuji-oi/",
+      "logicalUrl": "/people/ryuji-oi/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/shenghang-huang/",
+      "logicalUrl": "/people/shenghang-huang/",
       "lang": "ja",
       "kind": "person"
     },
@@ -196,8 +376,56 @@
       "kind": "person"
     },
     {
+      "url": "/people/takuma-ishibashi/",
+      "logicalUrl": "/people/takuma-ishibashi/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/takuto-nakamori/",
+      "logicalUrl": "/people/takuto-nakamori/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
       "url": "/people/tatsuya-kaneko/",
       "logicalUrl": "/people/tatsuya-kaneko/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/teruaki-tada/",
+      "logicalUrl": "/people/teruaki-tada/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/yuki-ichikawa/",
+      "logicalUrl": "/people/yuki-ichikawa/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/yuki-iwahashi/",
+      "logicalUrl": "/people/yuki-iwahashi/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/yuki-yamakawa/",
+      "logicalUrl": "/people/yuki-yamakawa/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/yuta-nagahara/",
+      "logicalUrl": "/people/yuta-nagahara/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/yuto-karashima/",
+      "logicalUrl": "/people/yuto-karashima/",
       "lang": "ja",
       "kind": "person"
     },
@@ -244,6 +472,12 @@
       "kind": "page"
     },
     {
+      "url": "/research/past_projects/",
+      "logicalUrl": "/research/past_projects/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
       "url": "/research/sample-theme/",
       "logicalUrl": "/research/sample-theme/",
       "lang": "ja",
@@ -276,39 +510,73 @@
   ],
   "files": [
     "fragment/en_277c3db.pf_fragment",
+    "fragment/en_2ea650a.pf_fragment",
     "fragment/en_33c61c9.pf_fragment",
+    "fragment/en_464f2a8.pf_fragment",
     "fragment/en_4906599.pf_fragment",
+    "fragment/en_4cacb13.pf_fragment",
+    "fragment/en_4e6b6fc.pf_fragment",
     "fragment/en_4eb4df6.pf_fragment",
+    "fragment/en_5522553.pf_fragment",
     "fragment/en_5d6863a.pf_fragment",
     "fragment/en_6f81a8c.pf_fragment",
+    "fragment/en_72e8ab4.pf_fragment",
+    "fragment/en_74f4645.pf_fragment",
+    "fragment/en_74f70ee.pf_fragment",
+    "fragment/en_7fc520d.pf_fragment",
+    "fragment/en_88b2c8d.pf_fragment",
     "fragment/en_916c7bd.pf_fragment",
+    "fragment/en_97131aa.pf_fragment",
     "fragment/en_99bb375.pf_fragment",
     "fragment/en_9cae652.pf_fragment",
+    "fragment/en_9d840e6.pf_fragment",
+    "fragment/en_9ee2e72.pf_fragment",
     "fragment/en_a028bcd.pf_fragment",
+    "fragment/en_a6b4d75.pf_fragment",
     "fragment/en_a778a73.pf_fragment",
     "fragment/en_ac23a14.pf_fragment",
+    "fragment/en_b639ef2.pf_fragment",
+    "fragment/en_bfc544c.pf_fragment",
     "fragment/en_c0ac77d.pf_fragment",
+    "fragment/en_c43817b.pf_fragment",
+    "fragment/en_c458b59.pf_fragment",
     "fragment/en_cfbf9ad.pf_fragment",
     "fragment/en_d3d492a.pf_fragment",
+    "fragment/en_d3dcae5.pf_fragment",
+    "fragment/en_db8011c.pf_fragment",
     "fragment/en_e21eeeb.pf_fragment",
     "fragment/en_f2dadd7.pf_fragment",
     "fragment/en_f785a31.pf_fragment",
     "fragment/en_fbad665.pf_fragment",
     "fragment/ja_1dc8ddb.pf_fragment",
     "fragment/ja_21b556a.pf_fragment",
+    "fragment/ja_292ef57.pf_fragment",
     "fragment/ja_2d49be3.pf_fragment",
-    "fragment/ja_2e42d08.pf_fragment",
+    "fragment/ja_2dd32dd.pf_fragment",
+    "fragment/ja_373a2d7.pf_fragment",
+    "fragment/ja_37988c8.pf_fragment",
+    "fragment/ja_4aac487.pf_fragment",
     "fragment/ja_55cf249.pf_fragment",
+    "fragment/ja_56e2548.pf_fragment",
     "fragment/ja_575a528.pf_fragment",
     "fragment/ja_5c5196d.pf_fragment",
     "fragment/ja_5c75ec4.pf_fragment",
+    "fragment/ja_61f8cf4.pf_fragment",
+    "fragment/ja_63c27a3.pf_fragment",
     "fragment/ja_6facceb.pf_fragment",
+    "fragment/ja_7362fa9.pf_fragment",
     "fragment/ja_7e70a1c.pf_fragment",
     "fragment/ja_87e5b74.pf_fragment",
+    "fragment/ja_893cc4e.pf_fragment",
+    "fragment/ja_8dd9773.pf_fragment",
+    "fragment/ja_912ead6.pf_fragment",
     "fragment/ja_91eef4d.pf_fragment",
     "fragment/ja_9691b26.pf_fragment",
     "fragment/ja_9a95e17.pf_fragment",
     "fragment/ja_a1dde1a.pf_fragment",
+    "fragment/ja_a254bfa.pf_fragment",
+    "fragment/ja_b260a27.pf_fragment",
+    "fragment/ja_bdd0b97.pf_fragment",
     "fragment/ja_c795ff3.pf_fragment",
     "fragment/ja_c9e2ef6.pf_fragment",
     "fragment/ja_cae2866.pf_fragment",
@@ -316,12 +584,17 @@
     "fragment/ja_d17aaf1.pf_fragment",
     "fragment/ja_d1f8f93.pf_fragment",
     "fragment/ja_db813eb.pf_fragment",
+    "fragment/ja_e0c3e0b.pf_fragment",
+    "fragment/ja_e47b6c0.pf_fragment",
+    "fragment/ja_ea3ba65.pf_fragment",
     "fragment/ja_ebd3ee1.pf_fragment",
     "fragment/ja_ee465fb.pf_fragment",
+    "fragment/ja_f074d6d.pf_fragment",
+    "fragment/ja_f1d5872.pf_fragment",
     "fragment/ja_f43c4d6.pf_fragment",
     "fragment/ja_f731931.pf_fragment",
-    "index/en_9e34343.pf_index",
-    "index/ja_d490e45.pf_index",
+    "index/en_4c17b4c.pf_index",
+    "index/ja_b98ea03.pf_index",
     "pagefind-component-ui.css",
     "pagefind-component-ui.js",
     "pagefind-entry.json",
@@ -331,8 +604,8 @@
     "pagefind-ui.css",
     "pagefind-ui.js",
     "pagefind-worker.js",
-    "pagefind.en_9583b5612e.pf_meta",
-    "pagefind.ja_c5ee98c3ca.pf_meta",
+    "pagefind.en_139d4ad743.pf_meta",
+    "pagefind.ja_905b63b77b.pf_meta",
     "pagefind.js",
     "wasm.en.pagefind",
     "wasm.unknown.pagefind"

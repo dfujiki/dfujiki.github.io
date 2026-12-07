@@ -76,7 +76,7 @@
             <li data-menu-section="people">
               <a class="c-globalNavigation__categoryLink" href="/en/people/">People<svg class="icon" aria-hidden="true"><use xlink:href="/assets/img/sprite.svg#chevron_right"></use></svg></a>
               <ul class="c-globalNavigation__lower">
-                <li><a href="/en/people/#group-faculty">Faculty</a></li><li><a href="/en/people/#group-staff">Staff</a></li>
+                <li><a href="/en/people/#group-faculty">Faculty</a></li><li><a href="/en/people/#group-staff">Staff</a></li><li><a href="/en/people/#group-phd">PhD students</a></li><li><a href="/en/people/#group-master">Master&#39;s students</a></li><li><a href="/en/people/#group-undergraduate">Undergraduate students</a></li>
               </ul>
             </li>
           
@@ -185,7 +185,7 @@
   <form class="lab-filters" data-pub-filters="" hidden="">
     <label>Year<span class="c-selectGroup"><select class="c-select" name="year"><option value="">All</option><option value="2027">2027</option><option value="2026">2026</option><option value="2025">2025</option></select></span></label>
     <label>Type<span class="c-selectGroup"><select class="c-select" name="type"><option value="">All</option><option value="journal">Journal papers</option><option value="international-conference">International conferences</option><option value="workshop">Workshops</option><option value="award">Awards</option></select></span></label>
-    <label>Author<span class="c-selectGroup"><select class="c-select" name="author"><option value="">All</option><option value="external:Alex Example">Alex Example</option><option value="image-sample">Example Visual Researcher</option><option value="external:Jane Example">Jane Example</option><option value="external:Sample Researcher">Sample Researcher</option><option value="sample-student">Sample Student</option></select></span></label>
+    <label>Author<span class="c-selectGroup"><select class="c-select" name="author"><option value="">All</option><option value="external:Alex Example">Alex Example</option><option value="external:Example Visual Researcher">Example Visual Researcher</option><option value="external:Jane Example">Jane Example</option><option value="external:Sample Researcher">Sample Researcher</option><option value="external:Sample Student">Sample Student</option></select></span></label>
     <button class="c-button" type="reset"><span class="c-button__label">Reset filters</span></button>
   </form>
   <p class="lab-results" role="status" tabindex="-1" data-pub-status=""><span data-pub-count="">4</span> publications <span data-pub-range="">(1–4)</span></p>
@@ -233,7 +233,7 @@
 </div>
 
 <ol class="lab-publications">
-<li class="lab-publication" data-pub-year="2026" data-pub-type="workshop" data-pub-authors="[&quot;image-sample&quot;,&quot;external:Alex Example&quot;]">
+<li class="lab-publication" data-pub-year="2026" data-pub-type="workshop" data-pub-authors="[&quot;external:Example Visual Researcher&quot;,&quot;external:Alex Example&quot;]">
   <div class="lab-publication__meta"><span>2026</span><span>Workshops</span></div>
   <h3 class="lab-publication__title"><a href="/publications/image-sample/">Visual Dataflow Architecture (Sample Publication)</a></h3>
   <p class="lab-publication__authors">Example Visual Researcher, Alex Example</p>
@@ -244,10 +244,10 @@
     
     <span class="lab-languageNote">Details in Japanese</span>
   </div>
-</li><li class="lab-publication" data-pub-year="2026" data-pub-type="journal" data-pub-authors="[&quot;sample-student&quot;,&quot;external:Sample Researcher&quot;]">
+</li><li class="lab-publication" data-pub-year="2026" data-pub-type="journal" data-pub-authors="[&quot;external:Sample Student&quot;,&quot;external:Sample Researcher&quot;]">
   <div class="lab-publication__meta"><span>2026</span><span>Journal papers</span></div>
   <h3 class="lab-publication__title"><a href="/publications/sample-journal/">Exploring Efficient Computing Systems: A Sample Study</a></h3>
-  <p class="lab-publication__authors"><a href="/people/sample-student/">Sample Student</a>, Sample Researcher</p>
+  <p class="lab-publication__authors">Sample Student, Sample Researcher</p>
   <p class="lab-publication__venue">Journal of Example Systems (sample)</p>
   <div class="lab-publication__links">
     
@@ -272,10 +272,10 @@
 </div>
 
 <ol class="lab-publications">
-<li class="lab-publication" data-pub-year="2025" data-pub-type="award" data-pub-authors="[&quot;sample-student&quot;]">
+<li class="lab-publication" data-pub-year="2025" data-pub-type="award" data-pub-authors="[&quot;external:Sample Student&quot;]">
   <div class="lab-publication__meta"><span>2025</span><span>Awards</span></div>
   <h3 class="lab-publication__title"><a href="/publications/sample-award/">サンプル研究発表賞</a></h3>
-  <p class="lab-publication__authors"><a href="/people/sample-student/">Sample Student</a></p>
+  <p class="lab-publication__authors">Sample Student</p>
   <p class="lab-publication__venue">サンプル研究会</p>
   <div class="lab-publication__links">
     
@@ -337,7 +337,7 @@
   </div>
 </div>
 <ol class="lab-publications"></ol></section></template>
-  <script type="application/json" data-pub-data="">{"base":"/en/publications/","size":20,"items":[{"url":"/en/publications/sample-paper/","title":"A Sample Architecture for Collaborative Computing","year":"2027","type":"international-conference","typeLabel":"International conferences","authors":[{"name":"Sample Researcher","key":"external:Sample Researcher","url":""},{"name":"Jane Example","key":"external:Jane Example","url":""}],"venue":"Example Computing Conference (sample)","languageNote":"","links":[{"url":"/en/publications/sample-paper/cite.bib","label":"BibTeX ↓","download":true}]},{"url":"/publications/image-sample/","title":"Visual Dataflow Architecture (Sample Publication)","year":"2026","type":"workshop","typeLabel":"Workshops","authors":[{"name":"Example Visual Researcher","key":"image-sample","url":""},{"name":"Alex Example","key":"external:Alex Example","url":""}],"venue":"Example Systems Workshop（架空の業績）","languageNote":"Details in Japanese","links":[]},{"url":"/publications/sample-journal/","title":"Exploring Efficient Computing Systems: A Sample Study","year":"2026","type":"journal","typeLabel":"Journal papers","authors":[{"name":"Sample Student","key":"sample-student","url":"/people/sample-student/"},{"name":"Sample Researcher","key":"external:Sample Researcher","url":""}],"venue":"Journal of Example Systems (sample)","languageNote":"Details in Japanese","links":[]},{"url":"/publications/sample-award/","title":"サンプル研究発表賞","year":"2025","type":"award","typeLabel":"Awards","authors":[{"name":"Sample Student","key":"sample-student","url":"/people/sample-student/"}],"venue":"サンプル研究会","languageNote":"Details in Japanese","links":[]}]}</script>
+  <script type="application/json" data-pub-data="">{"base":"/en/publications/","size":20,"items":[{"url":"/en/publications/sample-paper/","title":"A Sample Architecture for Collaborative Computing","year":"2027","type":"international-conference","typeLabel":"International conferences","authors":[{"name":"Sample Researcher","key":"external:Sample Researcher","url":""},{"name":"Jane Example","key":"external:Jane Example","url":""}],"venue":"Example Computing Conference (sample)","languageNote":"","links":[{"url":"/en/publications/sample-paper/cite.bib","label":"BibTeX ↓","download":true}]},{"url":"/publications/image-sample/","title":"Visual Dataflow Architecture (Sample Publication)","year":"2026","type":"workshop","typeLabel":"Workshops","authors":[{"name":"Example Visual Researcher","key":"external:Example Visual Researcher","url":""},{"name":"Alex Example","key":"external:Alex Example","url":""}],"venue":"Example Systems Workshop（架空の業績）","languageNote":"Details in Japanese","links":[]},{"url":"/publications/sample-journal/","title":"Exploring Efficient Computing Systems: A Sample Study","year":"2026","type":"journal","typeLabel":"Journal papers","authors":[{"name":"Sample Student","key":"external:Sample Student","url":""},{"name":"Sample Researcher","key":"external:Sample Researcher","url":""}],"venue":"Journal of Example Systems (sample)","languageNote":"Details in Japanese","links":[]},{"url":"/publications/sample-award/","title":"サンプル研究発表賞","year":"2025","type":"award","typeLabel":"Awards","authors":[{"name":"Sample Student","key":"external:Sample Student","url":""}],"venue":"サンプル研究会","languageNote":"Details in Japanese","links":[]}]}</script>
 </div>
 
 
