@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "mode": "production",
+  "prefix": "/",
+  "entries": [
+    {
+      "url": "/en/about/",
+      "logicalUrl": "/en/about/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/access/",
+      "logicalUrl": "/en/access/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/external_link/",
+      "logicalUrl": "/en/external_link/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/for-applicants/",
+      "logicalUrl": "/en/for-applicants/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/",
+      "logicalUrl": "/en/",
+      "lang": "en",
+      "kind": "home"
+    },
+    {
+      "url": "/en/lablife/",
+      "logicalUrl": "/en/lablife/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/news/sample-news/",
+      "logicalUrl": "/en/news/sample-news/",
+      "lang": "en",
+      "kind": "news"
+    },
+    {
+      "url": "/en/people/alumni/",
+      "logicalUrl": "/en/people/alumni/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/people/daichi-fujiki/",
+      "logicalUrl": "/en/people/daichi-fujiki/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/",
+      "logicalUrl": "/en/people/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/people/juri-hashimoto/",
+      "logicalUrl": "/en/people/juri-hashimoto/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/masato-motomura/",
+      "logicalUrl": "/en/people/masato-motomura/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/taeko-tsuchiya/",
+      "logicalUrl": "/en/people/taeko-tsuchiya/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/people/tatsuya-kaneko/",
+      "logicalUrl": "/en/people/tatsuya-kaneko/",
+      "lang": "en",
+      "kind": "person"
+    },
+    {
+      "url": "/en/publications/sample-paper/",
+      "logicalUrl": "/en/publications/sample-paper/",
+      "lang": "en",
+      "kind": "publication"
+    },
+    {
+      "url": "/en/research/",
+      "logicalUrl": "/en/research/",
+      "lang": "en",
+      "kind": "page"
+    },
+    {
+      "url": "/en/research/sample-theme/",
+      "logicalUrl": "/en/research/sample-theme/",
+      "lang": "en",
+      "kind": "research"
+    },
+    {
+      "url": "/about/",
+      "logicalUrl": "/about/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/access/",
+      "logicalUrl": "/access/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/external_link/",
+      "logicalUrl": "/external_link/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/for-applicants/",
+      "logicalUrl": "/for-applicants/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/",
+      "logicalUrl": "/",
+      "lang": "ja",
+      "kind": "home"
+    },
+    {
+      "url": "/lablife/",
+      "logicalUrl": "/lablife/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/news/image-sample/",
+      "logicalUrl": "/news/image-sample/",
+      "lang": "ja",
+      "kind": "news"
+    },
+    {
+      "url": "/news/sample-news/",
+      "logicalUrl": "/news/sample-news/",
+      "lang": "ja",
+      "kind": "news"
+    },
+    {
+      "url": "/people/alumni/",
+      "logicalUrl": "/people/alumni/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/people/daichi-fujiki/",
+      "logicalUrl": "/people/daichi-fujiki/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/",
+      "logicalUrl": "/people/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/people/juri-hashimoto/",
+      "logicalUrl": "/people/juri-hashimoto/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/masato-motomura/",
+      "logicalUrl": "/people/masato-motomura/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/sample-student/",
+      "logicalUrl": "/people/sample-student/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/taeko-tsuchiya/",
+      "logicalUrl": "/people/taeko-tsuchiya/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/people/tatsuya-kaneko/",
+      "logicalUrl": "/people/tatsuya-kaneko/",
+      "lang": "ja",
+      "kind": "person"
+    },
+    {
+      "url": "/publications/image-sample/",
+      "logicalUrl": "/publications/image-sample/",
+      "lang": "ja",
+      "kind": "publication"
+    },
+    {
+      "url": "/publications/sample-award/",
+      "logicalUrl": "/publications/sample-award/",
+      "lang": "ja",
+      "kind": "publication"
+    },
+    {
+      "url": "/publications/sample-journal/",
+      "logicalUrl": "/publications/sample-journal/",
+      "lang": "ja",
+      "kind": "publication"
+    },
+    {
+      "url": "/publications/sample-paper/",
+      "logicalUrl": "/publications/sample-paper/",
+      "lang": "ja",
+      "kind": "publication"
+    },
+    {
+      "url": "/research/efficient-computing/",
+      "logicalUrl": "/research/efficient-computing/",
+      "lang": "ja",
+      "kind": "research"
+    },
+    {
+      "url": "/research/image-sample/",
+      "logicalUrl": "/research/image-sample/",
+      "lang": "ja",
+      "kind": "research"
+    },
+    {
+      "url": "/research/",
+      "logicalUrl": "/research/",
+      "lang": "ja",
+      "kind": "page"
+    },
+    {
+      "url": "/research/sample-theme/",
+      "logicalUrl": "/research/sample-theme/",
+      "lang": "ja",
+      "kind": "research"
+    },
+    {
+      "url": "/news/",
+      "logicalUrl": "/news/",
+      "lang": "ja",
+      "kind": "archive"
+    },
+    {
+      "url": "/publications/",
+      "logicalUrl": "/publications/",
+      "lang": "ja",
+      "kind": "archive"
+    },
+    {
+      "url": "/en/news/",
+      "logicalUrl": "/en/news/",
+      "lang": "en",
+      "kind": "archive"
+    },
+    {
+      "url": "/en/publications/",
+      "logicalUrl": "/en/publications/",
+      "lang": "en",
+      "kind": "archive"
+    }
+  ],
+  "files": [
+    "fragment/en_225cac3.pf_fragment",
+    "fragment/en_323259f.pf_fragment",
+    "fragment/en_3b7418d.pf_fragment",
+    "fragment/en_5ad0abf.pf_fragment",
+    "fragment/en_5d6863a.pf_fragment",
+    "fragment/en_6f81a8c.pf_fragment",
+    "fragment/en_86c65d5.pf_fragment",
+    "fragment/en_9629ea8.pf_fragment",
+    "fragment/en_99bb375.pf_fragment",
+    "fragment/en_9cae652.pf_fragment",
+    "fragment/en_9d825c5.pf_fragment",
+    "fragment/en_c08747b.pf_fragment",
+    "fragment/en_c2e2db9.pf_fragment",
+    "fragment/en_cfbf9ad.pf_fragment",
+    "fragment/en_db4aa88.pf_fragment",
+    "fragment/en_e21eeeb.pf_fragment",
+    "fragment/en_f2c1df9.pf_fragment",
+    "fragment/en_f2dadd7.pf_fragment",
+    "fragment/en_f785a31.pf_fragment",
+    "fragment/ja_26f46ba.pf_fragment",
+    "fragment/ja_2a62b95.pf_fragment",
+    "fragment/ja_4644939.pf_fragment",
+    "fragment/ja_59d1716.pf_fragment",
+    "fragment/ja_5c5196d.pf_fragment",
+    "fragment/ja_5c75ec4.pf_fragment",
+    "fragment/ja_6facceb.pf_fragment",
+    "fragment/ja_768cb4a.pf_fragment",
+    "fragment/ja_7e70a1c.pf_fragment",
+    "fragment/ja_8b5f9ee.pf_fragment",
+    "fragment/ja_9691b26.pf_fragment",
+    "fragment/ja_98509b3.pf_fragment",
+    "fragment/ja_9a95e17.pf_fragment",
+    "fragment/ja_9e4799b.pf_fragment",
+    "fragment/ja_af6f1ba.pf_fragment",
+    "fragment/ja_b298859.pf_fragment",
+    "fragment/ja_bffd4f9.pf_fragment",
+    "fragment/ja_c795ff3.pf_fragment",
+    "fragment/ja_cae2866.pf_fragment",
+    "fragment/ja_cb16371.pf_fragment",
+    "fragment/ja_ccbc39c.pf_fragment",
+    "fragment/ja_d1f8f93.pf_fragment",
+    "fragment/ja_d2305a5.pf_fragment",
+    "fragment/ja_d70b077.pf_fragment",
+    "fragment/ja_db813eb.pf_fragment",
+    "fragment/ja_ebd3ee1.pf_fragment",
+    "index/en_53d2b05.pf_index",
+    "index/ja_695164e.pf_index",
+    "pagefind-component-ui.css",
+    "pagefind-component-ui.js",
+    "pagefind-entry.json",
+    "pagefind-highlight.js",
+    "pagefind-modular-ui.css",
+    "pagefind-modular-ui.js",
+    "pagefind-ui.css",
+    "pagefind-ui.js",
+    "pagefind-worker.js",
+    "pagefind.en_1c7168dc95.pf_meta",
+    "pagefind.ja_38e2f9ee4f.pf_meta",
+    "pagefind.js",
+    "wasm.en.pagefind",
+    "wasm.unknown.pagefind"
+  ]
+}

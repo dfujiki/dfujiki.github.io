@@ -1,0 +1,17 @@
+[
+  {
+    "from": "/ja/",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/feed/",
+    "to": "/feed.xml",
+    "status": 301
+  },
+  {
+    "from": "/en/feed/",
+    "to": "/en/feed.xml",
+    "status": 301
+  }
+]

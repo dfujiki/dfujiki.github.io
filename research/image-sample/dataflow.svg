@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef2fb"/><stop offset="1" stop-color="#dce7f5"/></linearGradient></defs>
+<rect width="1200" height="720" rx="32" fill="url(#bg)"/>
+<g font-family="sans-serif" fill="#203475"><text x="64" y="86" font-size="20" letter-spacing="4">ARTIC / SAMPLE ILLUSTRATION</text>
+<text x="64" y="166" font-size="40" font-weight="700">DATAFLOW RESEARCH</text>
+<path d="M304 346H450M750 346H896M600 398V494" fill="none" stroke="#6885bb" stroke-width="10"/>
+<rect x="80" y="280" width="224" height="132" rx="20" fill="#fff"/><rect x="450" y="252" width="300" height="186" rx="24" fill="#203475"/><rect x="896" y="280" width="224" height="132" rx="20" fill="#fff"/>
+<rect x="450" y="494" width="300" height="92" rx="18" fill="#bdcfea"/>
+<g text-anchor="middle" font-size="26"><text x="192" y="356">INPUT</text><text x="600" y="354" fill="#fff">COMPUTE</text><text x="1008" y="356">OUTPUT</text><text x="600" y="552">MEMORY</text></g>
+<text x="64" y="660" font-size="18" fill="#536487">Fictional content for layout preview</text></g></svg>

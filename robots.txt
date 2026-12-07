@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dfujiki.github.io/sitemap.xml
