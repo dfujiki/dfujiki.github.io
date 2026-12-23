@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef2fb"/><stop offset="1" stop-color="#dce7f5"/></linearGradient></defs>
-<rect width="1200" height="720" rx="32" fill="url(#bg)"/>
-<g font-family="sans-serif" fill="#203475"><text x="64" y="86" font-size="20" letter-spacing="4">ARTIC / SAMPLE ILLUSTRATION</text>
-<text x="64" y="166" font-size="40" font-weight="700">RESEARCH SEMINAR</text>
-<rect x="180" y="220" width="660" height="330" rx="20" fill="#fff"/><rect x="220" y="260" width="580" height="230" rx="12" fill="#203475"/>
-<path d="M276 432L380 350L484 394L588 310L738 338" fill="none" stroke="#abc8ef" stroke-width="12"/>
-<rect x="900" y="390" width="170" height="180" rx="16" fill="#a9bfdf"/><circle cx="980" cy="290" r="55" fill="#203475"/><path d="M894 390C894 308 1066 308 1066 390" fill="#203475"/>
-<text x="64" y="660" font-size="18" fill="#536487">Fictional content for layout preview</text></g></svg>
